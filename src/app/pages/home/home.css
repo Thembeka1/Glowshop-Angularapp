@@ -1,0 +1,52 @@
+.hero{
+    height:90vh;
+    background-image: url("https://i.pinimg.com/736x/40/1d/11/401d119b712b79bd1d7a74747c882497.jpg");
+    background-size:cover;
+    background-position:50%;
+    display:flex;
+    align-items:center;
+    padding-left:80px;
+  }
+  
+  .hero-text{
+    width:500px;
+  }
+  
+  .hero-text h1{
+    font-size:70px;
+    margin-bottom:20px;
+  }
+  .hero-text p{
+    font-size:22px;
+    margin-bottom:30px;
+  }
+  
+  .hero button{
+    padding:15px 30px;
+    border:none;
+    background:#070707;
+    color:white;
+    border-radius:30px;
+    font-size:18px;
+  }
+    
+
+  .categories{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:50px;
+    background:#efe6db;
+  }
+  
+  .category{
+    text-align:center;
+  }
+  
+  .category img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:2px solid #040404;
+  }
+  

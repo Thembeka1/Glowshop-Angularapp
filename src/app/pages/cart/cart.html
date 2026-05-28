@@ -1,0 +1,21 @@
+<div class="cart">
+<h1>Cart</h1>
+<div class="cart-wrapper">
+<div class="cart-container">
+
+  <div class="cart-item" *ngFor="let item of cartItems; let i = index">
+    <img [src]="item.image" alt="{{ item.name }}" class="cart-img">
+    <div class="item-info">
+      <h2>{{ item.name }}</h2>
+      <p>R{{ item.price }}</p>
+    </div>
+
+    <button (click)="remove(i)">Remove</button>
+
+  </div>
+
+  <h2 class="total">Total: R{{ total }}</h2>
+
+</div>
+</div>
+</div>
