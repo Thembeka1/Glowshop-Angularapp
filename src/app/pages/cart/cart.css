@@ -1,101 +1,182 @@
-/* Page center */
-body {
-  margin: 0;
+/* =========================
+   PAGE
+========================= */
+.cart {
   min-height: 100vh;
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;
+  background: #f3f4f6;
+  padding: 40px 20px;
 }
 
-.cart{
-  background-color: #b9b3a5;
- padding: 20px;
-  height: 100vh;
- 
-  
+/* =========================
+   TITLE
+========================= */
+h1 {
+  text-align: center;
+  font-size: 32px;
+  color: #111827;
+  margin-bottom: 20px;
 }
 
+/* =========================
+   OUTER WRAPPER
+========================= */
 .cart-wrapper {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  
+  width: 100%;
+  max-width: 550px;
+  padding: 15px;
+  border: 2px solid #d1d5db;
+  border-radius: 20px;
+  background: transparent;
 }
 
-/* Card container */
+/* =========================
+   MAIN CONTAINER
+========================= */
 .cart-container {
-  width: 420px;
-  background: white;
-  padding: 30px;
-  border-radius: 20px;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  width: 100%;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+
   display: flex;
   flex-direction: column;
   gap: 15px;
+
+  box-sizing: border-box;
 }
 
-/* Title */
-h1 {
+/* =========================
+   EMPTY CART
+========================= */
+.empty-cart {
   text-align: center;
-  color: #030303;
-  margin-bottom: 15px;
+  padding: 30px;
+  color: #6b7280;
 }
 
-/* Each item */
+/* =========================
+   ITEM CARD
+========================= */
 .cart-item {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 12px;
-  border: 1px solid #e6d5cc;
+  gap: 15px;
+  padding: 15px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
   border-radius: 14px;
+
+  flex-wrap: wrap;
 }
 
-/* Product image */
+/* =========================
+   IMAGE
+========================= */
 .cart-item img {
-  width: 60px;
-  height: 60px;
-  border-radius: 10px;
+  width: 80px;
+  height: 80px;
   object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
 }
 
-/* Item text */
+/* =========================
+   ITEM INFO
+========================= */
 .item-info {
   flex: 1;
+  min-width: 180px;
 }
 
 .item-info h2 {
-  font-size: 16px;
   margin: 0;
-  color: #333;
+  font-size: 17px;
+  color: #111827;
 }
 
 .item-info p {
-  margin: 5px 0 0;
-  color: #b07f67;
+  margin-top: 5px;
+  color: #6b7280;
 }
 
-/* Remove button */
-button {
-  padding: 8px 12px;
+/* =========================
+   QUANTITY
+========================= */
+.qty-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.qty-control button {
+  width: 28px;
+  height: 28px;
   border: none;
-  border-radius: 10px;
-  background: #0a0a0a;
+  border-radius: 6px;
+  background: #374151;
   color: white;
   cursor: pointer;
-  transition: 0.3s;
 }
 
-button:hover {
-  background: #b07f67;
-  transform: translateY(-2px);
+.qty-control button:hover {
+  background: #111827;
 }
 
-/* Total */
+.qty-control span {
+  font-weight: bold;
+}
+
+/* =========================
+   REMOVE BUTTON
+========================= */
+.remove-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #ef4444;
+  color: white;
+  cursor: pointer;
+
+  align-self: flex-start;
+}
+
+.remove-btn:hover {
+  background: #dc2626;
+}
+
+/* =========================
+   TOTAL
+========================= */
 .total {
   text-align: center;
-  margin-top: 10px;
-  color: #5c3b2e;
-  font-size: 18px;
+  font-size: 20px;
   font-weight: bold;
+  color: #111827;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* =========================
+   CHECKOUT BUTTON
+========================= */
+.checkout-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #374151, #111827);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.checkout-btn:hover {
+  transform: translateY(-2px);
 }

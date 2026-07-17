@@ -1,26 +1,116 @@
+<section class="categories">
 
+  <a class="category" (click)="filterCategory('Lips')">
+    <img src="https://i.pinimg.com/736x/3a/e1/06/3ae1067e1be6aaa7b7061a885264521d.jpg">
+    <p>Lips</p>
+  </a>
 
-<!-- PRODUCTS -->
+  <a class="category" (click)="filterCategory('Face')">
+    <img src="https://i.pinimg.com/736x/c5/ec/6f/c5ec6f45315106c0c158b69e27614634.jpg">
+    <p>Face</p>
+  </a>
+
+  <a class="category" (click)="filterCategory('Eyes')">
+    <img src="https://i.pinimg.com/1200x/1b/e0/55/1be055ea4554f4bf2ede4fca7c16c088.jpg">
+    <p>Eyes</p>
+  </a>
+
+  <a class="category" (click)="filterCategory('SKINCARE')">
+    <img src="https://i.pinimg.com/736x/6c/39/60/6c3960de65fa2f321bc10ce163891e34.jpg">
+    <p>Skincare</p>
+  </a>
+
+</section>
+
+<!-- SHOW ALL -->
+<div class="show-all">
+  <button (click)="showAllProducts()">
+    Show All Products
+  </button>
+</div>
+
 <section class="products">
 
   <h2>Products</h2>
 
+  <!-- SEARCH -->
+  <div class="search-product">
+
+    <input
+      type="text"
+      placeholder="Search product..."
+      [(ngModel)]="searchText"
+      (input)="searchProduct()"
+    />
+
+    <button (click)="searchProduct()">
+      Search
+    </button>
+
+  </div>
+
+  <!-- NO PRODUCTS MESSAGE -->
+  <p *ngIf="filtered.length === 0">
+    No products found.
+  </p>
+
+  <!-- PRODUCT GRID -->
   <div class="product-grid">
 
-    <div class="card" *ngFor="let product of products">
+    <div class="card"
+         *ngFor="let product of filtered"
+         (click)="openProduct(product)">
 
-      <img [src]="product.image" alt="{{ product.name }}">
+      <img [src]="product.image" [alt]="product.name">
 
-      <h3>{{ product.name }}</h3>
+      <div class="card-content">
 
-      <p>R{{ product.price }}</p>
+        <h3>{{ product.name }}</h3>
 
-      <button class="button" (click)="addToCart(product)">
-        Add To Cart
-      </button>
+        <p class="description">
+          {{ product.description }}
+        </p>
+
+        <p class="price">
+          R{{ product.price }}
+        </p>
+
+        <!-- STOP MODAL OPEN -->
+        <button
+          class="button"
+          (click)="addToCart(product); $event.stopPropagation()">
+          Add To Cart
+        </button>
+
+      </div>
 
     </div>
 
   </div>
 
 </section>
+
+<!-- MODAL -->
+<div class="modal-backdrop"
+     *ngIf="showModal"
+     (click)="closeModal()">
+</div>
+
+<div class="modal"
+     *ngIf="showModal">
+
+  <button class="close-btn" (click)="closeModal()">✖</button>
+
+  <img [src]="selectedProduct?.image" [alt]="selectedProduct?.name">
+
+  <h2>{{ selectedProduct?.name }}</h2>
+
+  <p>{{ selectedProduct?.description }}</p>
+
+  <p class="price">R{{ selectedProduct?.price }}</p>
+
+  <button class="button" (click)="addToCart(selectedProduct)">
+    Add To Cart
+  </button>
+
+</div>

@@ -1,52 +1,91 @@
-.hero{
-    height:90vh;
-    background-image: url("https://i.pinimg.com/736x/40/1d/11/401d119b712b79bd1d7a74747c882497.jpg");
-    background-size:cover;
-    background-position:50%;
-    display:flex;
-    align-items:center;
-    padding-left:80px;
-  }
-  
-  .hero-text{
-    width:500px;
-  }
-  
-  .hero-text h1{
-    font-size:70px;
-    margin-bottom:20px;
-  }
-  .hero-text p{
-    font-size:22px;
-    margin-bottom:30px;
-  }
-  
-  .hero button{
-    padding:15px 30px;
-    border:none;
-    background:#070707;
-    color:white;
-    border-radius:30px;
-    font-size:18px;
-  }
-    
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+  height: 100vh;
+  background-image:
+    linear-gradient(
+      rgba(101, 96, 96, 0.65),
+      rgba(200, 200, 200, 0.45)
+    ),
+    url("https://i.pinimg.com/736x/13/ae/69/13ae694853fb644431163e5421b198be.jpg");
 
-  .categories{
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    padding:50px;
-    background:#efe6db;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  padding: 20px;
+}
+
+/* =========================
+   HERO TEXT BOX
+========================= */
+.hero-text {
+  max-width: 700px;
+  padding: 30px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+/* =========================
+   HEADING
+========================= */
+.hero-text h1 {
+  font-size: 65px;
+  color: #f7eaea;
+  font-style: italic;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   PARAGRAPH
+========================= */
+.hero-text p {
+  font-size: 20px;
+  color: white;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.hero button {
+  padding: 15px 28px;
+  border: none;
+  background: #070707;
+  color: white;
+  border-radius: 30px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.hero button:hover {
+  transform: translateY(-3px);
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 42px;
   }
-  
-  .category{
-    text-align:center;
+
+  .hero-text p {
+    font-size: 17px;
   }
-  
-  .category img{
-    width:120px;
-    height:120px;
-    border-radius:50%;
-    border:2px solid #040404;
+
+  .hero button {
+    width: 100%;
   }
-  
+}

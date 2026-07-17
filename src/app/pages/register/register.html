@@ -1,43 +1,41 @@
-<div class="register">
-<h1>Register</h1>
-<div class="register-container">
-<form #registerForm="ngForm" (ngSubmit)="register()">
+<div class="register-page">
 
-  <input
-  type="text"
-  name="username"
-  [(ngModel)]="user.username"
-  required
-  placeholder="Username"
-  >
+  <div class="register-card">
 
-  <br><br>
+    <div class="register-header">
+      <h1>Create Account ✨</h1>
+      <p>Join GlowLab and start your beauty journey</p>
+    </div>
 
-  <input
-  type="email"
-  name="email"
-  [(ngModel)]="user.email"
-  required
-  email
-  placeholder="Email"
-  >
+    <form (ngSubmit)="register()" #form="ngForm">
 
-  <br><br>
+      <div class="input-group">
+        <label>Username</label>
+        <input type="text" [(ngModel)]="user.username" name="username" placeholder="Enter username" required />
+      </div>
 
-  <input
-  type="password"
-  name="password"
-  [(ngModel)]="user.password"
-  required
-  minlength="6"
-  placeholder="Password"
-  >
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" [(ngModel)]="user.email" name="email" placeholder="Enter email" required />
+      </div>
 
-  <br><br>
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" [(ngModel)]="user.password" name="password" placeholder="Create password" required />
+      </div>
 
-  <button type="submit">
-    Register
-  </button>
+      <button type="submit">
+        Register
+      </button>
 
-</form>
+      <p class="login-text">
+        Already have an account?
+        <a routerLink="/login">Login</a>
+      
+      </p>
+
+    </form>
+
+  </div>
+
 </div>

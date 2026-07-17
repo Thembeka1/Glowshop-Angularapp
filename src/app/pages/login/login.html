@@ -1,34 +1,41 @@
-<div class="login">
-<h1>Login</h1>
+<div class="login-page">
 
-<div class="login-container">
+  <div class="login-card">
 
-    <form
-    [formGroup]="loginForm"
-    (ngSubmit)="login()"
-    >
-  
-      <input
-      type="email"
-      formControlName="email"
-      placeholder="Email Address"
-      >
-  
-      <br><br>
-  
-      <input
-      type="password"
-      formControlName="password"
-      placeholder="Password"
-      >
-  
-      <br><br>
-  
-      <button type="submit">
+    <div class="login-header">
+      <h1>Welcome Back ✨</h1>
+      <p>Login to continue shopping GlowLab beauty products</p>
+    </div>
+
+    <form [formGroup]="loginForm" (ngSubmit)="login()">
+
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" formControlName="email" placeholder="Enter your email" />
+        <small class="error" *ngIf="loginForm.get('email')?.invalid && loginForm.get('email')?.touched">
+          Valid email required
+        </small>
+      </div>
+
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" formControlName="password" placeholder="Enter your password" />
+        <small class="error" *ngIf="loginForm.get('password')?.invalid && loginForm.get('password')?.touched">
+          Password required
+        </small>
+      </div>
+
+      <button type="submit" [disabled]="loginForm.invalid">
         Login
       </button>
-  
+
+      <p class="register-text">
+        Don't have an account?
+        <a routerLink="/register">Create account</a>
+      </p>
+
     </form>
-  
+
   </div>
+
 </div>

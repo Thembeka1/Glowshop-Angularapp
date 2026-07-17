@@ -1,0 +1,50 @@
+.about {
+    min-height: 80vh;
+    background: #FFFDF9;
+    padding: 80px 20px;
+  }
+  
+  .about-content {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+  }
+  
+  .about h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+  }
+  
+  .tagline {
+    color: #C8A96B;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 30px;
+  }
+  
+  .about p {
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 20px;
+  }
+  
+  .about-stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+  }
+  
+  .stat {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 220px;
+    border: 2px solid #b6b2a8;
+  }
+  
+  .stat h2 {
+    color: #C8A96B;
+    font-size: 35px;
+  }

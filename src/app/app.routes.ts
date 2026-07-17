@@ -4,6 +4,10 @@ import { ProductsComponent } from './pages/products/products';
 import { CartComponent } from './pages/cart/cart';
 import { LoginComponent } from './pages/login/login';
 import { RegisterComponent } from './pages/register/register';
+import { About } from './pages/about/about';
+import { Contact } from './pages/contact/contact';
+
+
 
 
 export const routes: Routes = [
@@ -12,10 +16,19 @@ export const routes: Routes = [
 
   {path: 'products',component: ProductsComponent},
 
-  {path: 'cart',component: CartComponent},
+{ path: 'cart', component: CartComponent },
 
   {path: 'login',component: LoginComponent},
+  
+  {path: 'register',component: RegisterComponent},
 
-  {path: 'register',component: RegisterComponent}
+  { path: 'about', component: About },
+
+  {path: 'contact', component: Contact}
+
 
 ];
+
+
+
+

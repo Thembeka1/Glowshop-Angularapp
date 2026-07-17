@@ -1,94 +1,57 @@
-import { Component, OnInit } from '@angular/core';
-
 import { CommonModule } from '@angular/common';
+import { Component } from '@angular/core';
+import { ReactiveFormsModule, FormBuilder, Validators } from '@angular/forms';
+import { Router,RouterLink } from '@angular/router';
 
-import {
-
-  FormBuilder,
-
-  ReactiveFormsModule,
-
-  Validators,
-
-  FormGroup
-
-} from '@angular/forms';
 
 @Component({
   selector: 'app-login',
-
   standalone: true,
-
-  imports: [
-
-    CommonModule,
-
-    ReactiveFormsModule
-
-  ],
-
+  imports: [ReactiveFormsModule,RouterLink,CommonModule],
   templateUrl: './login.html',
-
   styleUrls: ['./login.css']
-
 })
+export class LoginComponent {
 
-export class LoginComponent implements OnInit {
+  loginForm: any;
 
-  loginForm!: FormGroup;
-
-  constructor(private fb: FormBuilder) {}
-
-  ngOnInit(): void {
+  constructor(private fb: FormBuilder, private router: Router) {
 
     this.loginForm = this.fb.group({
-
-      email: [
-
-        '',
-
-        [
-
-          Validators.required,
-
-          Validators.email
-
-        ]
-
-      ],
-
-      password: [
-
-        '',
-
-        [
-
-          Validators.required,
-
-          Validators.minLength(6)
-
-        ]
-
-      ]
-
+      email: ['', [Validators.required, Validators.email]],
+      password: ['', [Validators.required]]
     });
 
   }
 
-  login(){
+  login() {
 
-    console.log(this.loginForm.value);
+    const storedUser = JSON.parse(localStorage.getItem('user') || '{}');
+    const formValue = this.loginForm.value;
+  
+    if (
+      formValue.email === storedUser.email &&
+      formValue.password === storedUser.password
+    ) {
+      alert("Login successful!");
+  
+      // ✅ SAVE LOGIN STATE
+    localStorage.setItem('loggedIn', 'true');
+    localStorage.setItem('currentUser', JSON.stringify(storedUser));
 
-    const user = JSON.parse(
+    this.router.navigate(['/products']);
 
-      localStorage.getItem('user') || '{}'
-
-    );
-
-    console.log(user);
-
-    alert('Login Successful');
-
+  } else {
+    alert("Invalid email or password");
   }
+   
+  
 
-}
+const redirect = localStorage.getItem('redirectAfterLogin');
+
+if (redirect === 'checkout') {
+  localStorage.removeItem('redirectAfterLogin');
+  this.router.navigate(['/cart']);
+} else {
+  this.router.navigate(['/products']);
+}}}
