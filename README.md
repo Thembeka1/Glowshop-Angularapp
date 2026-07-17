@@ -1,59 +1,57 @@
-# GlowShop
+ 🛍️GlowShop E-commerce App
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.11.
+ Description
+GlowShop is an e-commerce web application built with Angular. It allows users to browse products, view product details, and enjoy a simple online shopping experience.
 
-## Development server
+Features
+- View products
+- Product details
+- Responsive user interface
+- Easy navigation
+- Modern Angular design
 
-To start a local development server, run:
+Technologies Used
+- Angular
+- TypeScript
+- HTML
+- CSS
+- Bootstrap
 
-```bash
-ng serve
-```
+## Getting Started
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
 
-## Code scaffolding
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### Installation
+1. Clone the repository:
+   git clone https://github.com/Thembeka1/Glowshop-Angularapp.git
+ 
 
-```bash
-ng generate component component-name
-```
+2. Navigate to the project folder:
+  
+   cd Glowshop-Angularapp
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
 
-```bash
-ng generate --help
-```
+3. Install dependencies:
 
-## Building
+   npm install
+ 
 
-To build the project run:
+4. Start the development server:
 
-```bash
-ng build
-```
+   ng serve
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
-## Running unit tests
+5. Open your browser and visit:
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+   http://localhost:4200
+ 
 
-```bash
-ng test
-```
+ What I Learned
+- Building applications with Angular
+- Creating reusable components
+- Routing in Angular
+- Responsive web design
+- Git and GitHub
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Author
+**Thembeka**
