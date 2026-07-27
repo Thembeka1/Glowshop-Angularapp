@@ -45,11 +45,11 @@ export class CartComponent implements OnInit {
 
     const isLoggedIn = localStorage.getItem('loggedIn');
   
-    if (!isLoggedIn) {
+    if (isLoggedIn !== 'true') {
+  
       alert('Please login first before checkout');
-      
-      // store where user was going
-      localStorage.setItem('redirectAfterLogin', 'checkout');
+  
+      localStorage.setItem('redirectAfterLogin', 'cart');
   
       this.router.navigate(['/login']);
       return;
@@ -58,10 +58,7 @@ export class CartComponent implements OnInit {
     alert('Checkout successful!');
   
     this.cartService.clearCart();
-    this.cartItems = [];
-    this.total = 0;
-  
-    // optional: stay on same page OR show message
+    this.loadCart();
   }
 }
 
