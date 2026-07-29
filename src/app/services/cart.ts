@@ -52,13 +52,12 @@ export class CartService {
     this.updateCart();
   }
 
-  //  NEW: increase quantity
+
   increaseQty(index: number) {
     this.cartItems[index].quantity++;
     this.updateCart();
   }
 
-  //  NEW: decrease quantity
   decreaseQty(index: number) {
     if (this.cartItems[index].quantity > 1) {
       this.cartItems[index].quantity--;

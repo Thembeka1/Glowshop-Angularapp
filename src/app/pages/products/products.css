@@ -1,6 +1,4 @@
-/* =========================
-   CATEGORY SECTION
-========================= */
+
 .categories {
   display: flex;
   justify-content: center;
@@ -42,9 +40,7 @@
   font-size: 14px;
   font-weight: 600;
 }
-/* =========================
-   SHOW ALL PRODUCTS BUTTON
-========================= */
+
 
 .show-all {
   display: flex;
@@ -141,9 +137,6 @@
   letter-spacing: 1px;
 }
 
-/* =========================
-   PRODUCT GRID (3 per row)
-========================= */
 .product-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -151,9 +144,7 @@
   max-width: 1200px;
   margin: auto;
 }
-/* =========================
-   PRODUCT CARD (FIXED WIDTH ISSUE)
-========================= */
+
 .card {
   background: rgb(255, 255, 255);
   border-radius: 16px;
@@ -174,9 +165,6 @@
   transform: translateY(-4px);
 }
 
-/* =========================
-   PRODUCT IMAGE
-========================= */
 .card img {
   width: 180px;
   height: 285px;
@@ -184,9 +172,7 @@
   border-radius: 10px;
   flex-shrink: 0;
 }
-/* =========================
-   TEXT CONTENT
-========================= */
+
 .card h3 {
   font-size: 18px;
   margin: 0;
@@ -221,9 +207,6 @@
   font-weight: bold;
 }
 
-/* =========================
-   BUTTON
-========================= */
 .button {
   margin-top: auto;
   width: 100%;
@@ -242,9 +225,7 @@
   transform: translateY(-2px);
 }
 
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
+
 @media (max-width: 900px) {
   .product-grid {
     grid-template-columns: repeat(2, 1fr);

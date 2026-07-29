@@ -1,6 +1,4 @@
-/* =========================
-   BACKGROUND
-========================= */
+
 
 .login-page {
   min-height: 100vh;
@@ -11,9 +9,7 @@
  
 }
 
-/* =========================
-   CARD
-========================= */
+
 
 .login-card {
   width: 380px;
@@ -46,9 +42,6 @@
   color: #666;
 }
 
-/* =========================
-   INPUTS
-========================= */
 
 .input-group {
   display: flex;
@@ -76,9 +69,6 @@ input:focus {
   box-shadow: 0 0 10px rgba(200,169,107,0.3);
 }
 
-/* =========================
-   BUTTON
-========================= */
 
 button {
   width: 100%;
@@ -103,19 +93,13 @@ button:disabled {
   cursor: not-allowed;
 }
 
-/* =========================
-   ERROR
-========================= */
-
 .error {
   color: red;
   font-size: 12px;
   margin-top: 4px;
 }
 
-/* =========================
-   REGISTER TEXT
-========================= */
+
 
 .register-text {
   text-align: center;
@@ -134,9 +118,7 @@ button:disabled {
   text-decoration: underline;
 }
 
-/* =========================
-   ANIMATION
-========================= */
+
 
 @keyframes fadeIn {
   from {

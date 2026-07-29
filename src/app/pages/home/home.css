@@ -1,6 +1,4 @@
-/* =========================
-   HERO SECTION
-========================= */
+
 .hero {
   height: 100vh;
   background-image:
@@ -22,9 +20,7 @@
   padding: 20px;
 }
 
-/* =========================
-   HERO TEXT BOX
-========================= */
+
 .hero-text {
   max-width: 700px;
   padding: 30px;
@@ -34,9 +30,7 @@
   backdrop-filter: blur(8px);
 }
 
-/* =========================
-   HEADING
-========================= */
+
 .hero-text h1 {
   font-size: 65px;
   color: #f7eaea;
@@ -45,9 +39,7 @@
   margin-bottom: 20px;
 }
 
-/* =========================
-   PARAGRAPH
-========================= */
+
 .hero-text p {
   font-size: 20px;
   color: white;
@@ -55,9 +47,6 @@
   line-height: 1.6;
 }
 
-/* =========================
-   BUTTON
-========================= */
 .hero button {
   padding: 15px 28px;
   border: none;
@@ -73,9 +62,7 @@
   transform: translateY(-3px);
 }
 
-/* =========================
-   MOBILE RESPONSIVE
-========================= */
+
 @media (max-width: 768px) {
   .hero-text h1 {
     font-size: 42px;
