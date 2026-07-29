@@ -22,39 +22,40 @@ export class LoginComponent {
     });
 
   }
-
   login() {
 
     const storedUser = JSON.parse(localStorage.getItem('user') || '{}');
     const formValue = this.loginForm.value;
-
+  
     if (
       formValue.email === storedUser.email &&
       formValue.password === storedUser.password
     ) {
-
+  
       alert("Login successful!");
-
-      // Save login state
+  
+   
       localStorage.setItem('loggedIn', 'true');
       localStorage.setItem('currentUser', JSON.stringify(storedUser));
-
-      // Redirect back to cart if coming from checkout
+  
+     
       const redirect = localStorage.getItem('redirectAfterLogin');
-
+  
       if (redirect) {
+  
         localStorage.removeItem('redirectAfterLogin');
-        this.router.navigate(['/cart']);
+        this.router.navigate([redirect]);
+  
       } else {
+  
         this.router.navigate(['/products']);
+  
       }
-
+  
     } else {
-
+  
       alert("Invalid email or password");
-
+  
     }
-
-  }
-
-}
+  
+  }}

@@ -1,0 +1,80 @@
+<section class="checkout">
+
+    <h1>Checkout</h1>
+  
+    <div class="checkout-wrapper">
+  
+      <div class="checkout-form">
+  
+        <h2>Customer Details</h2>
+  
+        <input
+          type="text"
+          placeholder="Full Name"
+          [(ngModel)]="customer.fullName">
+  
+        <input
+          type="email"
+          placeholder="Email"
+          [(ngModel)]="customer.email">
+  
+        <input
+          type="text"
+          placeholder="Phone Number"
+          [(ngModel)]="customer.phone">
+  
+        <input
+          type="text"
+          placeholder="Delivery Address"
+          [(ngModel)]="customer.address">
+  
+        <input
+          type="text"
+          placeholder="City"
+          [(ngModel)]="customer.city">
+  
+        <input
+          type="text"
+          placeholder="Postal Code"
+          [(ngModel)]="customer.postalCode">
+  
+        <h3>Payment Method</h3>
+  
+        <select [(ngModel)]="customer.payment">
+  
+          <option>Cash on Delivery</option>
+
+  
+        </select>
+  
+      </div>
+  
+      <div class="order-summary">
+  
+        <h2>Order Summary</h2>
+  
+        <div *ngFor="let item of cartItems">
+  
+          <p>
+            {{ item.name }} × {{ item.quantity }}
+          </p>
+  
+          <p>
+            R{{ item.price * item.quantity }}
+          </p>
+  
+        </div>
+  
+        <hr>
+  
+        <h3>Total: R{{ total }}</h3>
+  
+        <button (click)="placeOrder()">
+          Place Order
+        </button>
+  
+      </div>
+  
+    </div>
+  
+  </section>

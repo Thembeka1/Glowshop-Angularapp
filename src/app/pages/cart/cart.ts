@@ -41,24 +41,21 @@ export class CartComponent implements OnInit {
     this.cartService.decreaseQty(index);
     this.loadCart();
   }
-  checkout() {
+  checkout(): void {
 
     const isLoggedIn = localStorage.getItem('loggedIn');
   
+    console.log('loggedIn =', isLoggedIn);
+  
     if (isLoggedIn !== 'true') {
   
-      alert('Please login first before checkout');
-  
-      localStorage.setItem('redirectAfterLogin', 'cart');
-  
+      alert('Please login first before checkout.');
       this.router.navigate(['/login']);
       return;
     }
   
-    alert('Checkout successful!');
-  
-    this.cartService.clearCart();
-    this.loadCart();
+    this.router.navigate(['/checkout']);
   }
+   
 }
 

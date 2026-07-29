@@ -6,7 +6,7 @@ import { LoginComponent } from './pages/login/login';
 import { RegisterComponent } from './pages/register/register';
 import { About } from './pages/about/about';
 import { Contact } from './pages/contact/contact';
-
+import { CheckoutComponent } from './pages/checkout/checkout';
 
 
 
@@ -18,6 +18,8 @@ export const routes: Routes = [
 
 { path: 'cart', component: CartComponent },
 
+{ path: 'checkout', component: CheckoutComponent },
+
   {path: 'login',component: LoginComponent},
   
   {path: 'register',component: RegisterComponent},
@@ -25,7 +27,6 @@ export const routes: Routes = [
   { path: 'about', component: About },
 
   {path: 'contact', component: Contact}
-
 
 ];
 
